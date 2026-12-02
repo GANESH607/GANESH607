@@ -1,168 +1,277 @@
+::: {align="center"}
 # 👋 Hi, I'm Ganesh I
 
-🎓 Final Year B.Tech Student in Artificial Intelligence & Data Science
-📍 India
-💡 Passionate about Artificial Intelligence, Machine Learning, Backend Development, and Scalable Software Systems
+### Final-Year B.Tech Student in Artificial Intelligence & Data Science
 
----
+```{=html}
+<p>
+```
+`<a href="https://github.com/GANESH607">`{=html}
+`<img src="https://komarev.com/ghpvc/?username=GANESH607&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />`{=html}
+`</a>`{=html}
+`<a href="https://github.com/GANESH607?tab=followers">`{=html}
+`<img src="https://img.shields.io/github/followers/GANESH607?label=Followers&style=flat&color=1f6feb" alt="GitHub followers" />`{=html}
+`</a>`{=html}
+```{=html}
+</p>
+```
+`<a href="https://git.io/typing-svg">`{=html}
+`<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=AI+%26+Machine+Learning;Backend+%26+Full-Stack+Development;LLMs+%7C+RAG+%7C+AI+Agents+%7C+MCP;Building+software+that+solves+real+problems" alt="Typing animation" />`{=html}
+`</a>`{=html}
 
-## 🚀 About Me
+```{=html}
+<p>
+```
+`<img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-0A66C2?style=flat-square" />`{=html}
+`<img src="https://img.shields.io/badge/Focus-Backend%20Engineering-1F6FEB?style=flat-square" />`{=html}
+`<img src="https://img.shields.io/badge/Exploring-LLMs%20%26%20AI%20Agents-388BFD?style=flat-square" />`{=html}
+```{=html}
+</p>
+```
+📍 India · 💡 AI · Machine Learning · Backend Development · Scalable
+Software Systems
+:::🚀 About Me
+I'm a final-year B.Tech student in Artificial Intelligence & Data
+Science, interested in building intelligent systems and scalable
+backend applications. I enjoy working at the intersection of AI, machine
+learning, and software engineering to create solutions for real-world
+problems.
 
-I am a Final Year AI & Data Science student with a strong interest in building intelligent systems and scalable backend applications. I enjoy working at the intersection of Artificial Intelligence, Machine Learning, and Software Engineering to create solutions that solve real-world problems.
+Currently, I'm exploring Large Language Models (LLMs),
+Retrieval-Augmented Generation (RAG), AI agents, Model Context Protocol
+(MCP), and enterprise-level backend architectures.
+- 🤖 Building AI-powered applications and agentic workflows.
+- ⚙️ Developing backend services and REST APIs.
+- 🧠 Strengthening problem-solving and machine-learning fundamentals.
+- 🌱 Learning how to design reliable, scalable, production-oriented
+  systems.
+🧰 Tech Stack
+Programming Languages
+<p>
+<img src="https://skillicons.dev/icons?i=python,java" alt="Python and Java" />{=html}
+</p>
+Web Development & Backend
+<p>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,spring" alt="React, Node.js, Express, Spring" />{=html}
+</p>
+Databases
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="MongoDB and MySQL" />{=html}
+</p>
+AI, Machine Learning & Data
+<p>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />{=html}
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />{=html}
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />{=html}
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />{=html}
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />{=html}
+<img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logoColor=white" />{=html}
+<img src="https://img.shields.io/badge/LLMs-1F6FEB?style=for-the-badge" />{=html}
+<img src="https://img.shields.io/badge/RAG-0969DA?style=for-the-badge" />{=html}
+</p>
+Tools & Platforms
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Git, GitHub, VS Code and Postman" />{=html}
+</p>
+🌟 Featured Projects
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>
+🛡️ CIDAN Agents --- Regulatory Compliance Intelligence
+</h3>
+<p>
+<b>{=html}Tech:</b>{=html} Python, LangGraph, LangChain, RAG,
+ChromaDB, FastEmbed, Groq, FastAPI, Streamlit, PyMuPDF
+</p>
+<p>
+An AI-assisted multi-agent workflow designed to analyse regulatory
+circulars, identify obligations, connect them to existing policies, and
+support rule-change assessment.
+</p>
+<ul>
+<li>
+<b>{=html}Obligation Extraction Agent:</b>{=html} retrieves and
+extracts obligations from circulars, preserving source context.
+</li>
+<li>
+<b>{=html}Policy Mapping Agent:</b>{=html} maps extracted
+obligations to relevant internal policies.
+</li>
+<li>
+<b>{=html}Rule Proposal Agent:</b>{=html} proposes policy or rule
+changes based on identified gaps.
+</li>
+<li>
+<b>{=html}Test Case Generation Agent:</b>{=html} generates test
+scenarios to help validate proposed changes.
+</li>
+</ul>
+<p>
+Uses retrieval-augmented generation, embeddings, vector search, and a
+LangGraph-based orchestration workflow to support traceable analysis and
+backtesting.
+</p>
+</td>
+<td width="50%" valign="top">
+<h3>
+🤖 MEMOFLUX --- AI-Powered Developer Automation
+</h3>
+<p>
+<b>{=html}Tech:</b>{=html} LLMs, RAG, MCP, MongoDB, Node.js
+</p>
+<p>
+An AI-powered developer productivity platform designed to automate
+repetitive software engineering workflows.
+</p>
+<ul>
+<li>
+Produces technical documentation, test cases, bug reports, and code
+insights from repositories.
+</li>
+<li>
+Uses embedding-based retrieval to provide context from large codebases.
+</li>
+<li>
+Stores task history in MongoDB.
+</li>
+<li>
+Designed to support automated report delivery through email integration.
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>
+🚆 Train Reservation Management System
+</h3>
+<p>
+<b>{=html}Tech:</b>{=html} Java, Spring Boot, MySQL, REST APIs
+</p>
+<ul>
+<li>
+Train search, seat booking, ticket cancellation, and booking history.
+</li>
+<li>
+REST APIs and database schemas for trains, passengers, bookings, and
+seat allocation.
+</li>
+<li>
+Reservation workflows designed with concurrent booking scenarios and
+real-world edge cases in mind.
+</li>
+</ul>
+</td>
+<td width="50%" valign="top">
+<h3>
+🧠 WakeWise --- Sleep Alertness Prediction
+</h3>
+<p>
+<b>{=html}Tech:</b>{=html} Python, LSTM, Deep Learning, Time-Series
+Analysis
+</p>
+<ul>
+<li>
+Predicts alertness levels using sleep history and circadian rhythm
+patterns.
+</li>
+<li>
+Applies LSTM models to temporal sleep behaviour.
+</li>
+<li>
+Explores time-series forecasting and alertness scoring for fatigue
+awareness.
+</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>
+🎯 YOLO-Based Object Detection
+</h3>
+<p>
+<b>{=html}Tech:</b>{=html} Python, YOLO, OpenCV, Deep Learning
+</p>
+<ul>
+<li>
+Detects and classifies multiple objects in images and video streams.
+</li>
+<li>
+Uses OpenCV for image processing and visualisation.
+</li>
+<li>
+Explores real-time detection use cases in monitoring and automation.
+</li>
+</ul>
+</td>
+<td width="50%" valign="top">
+<h3>
+📚 Library Management System
+</h3>
+<p>
+<b>{=html}Tech:</b>{=html} MongoDB, Express.js, React.js, Node.js
+</p>
+<ul>
+<li>
+Full-stack application for book and user management.
+</li>
+<li>
+Book availability tracking and issuing workflows.
+</li>
+<li>
+Invoice generation, genre filtering, and database-driven content
+rendering.
+</li>
+</ul>
+</td>
+</tr>
+</table>
+🧩 CIDAN Agents --- Workflow at a Glance
+```mermaid
+flowchart TD
+    A[Regulatory Circular] --> B[Document Retrieval & Understanding]
+    B --> C[Agent 1: Obligation Extraction]
+    C --> D[Agent 2: Policy Mapping]
+    D --> E[Agent 3: Rule Proposal]
+    E --> F[Agent 4: Test Case Generation]
+    F --> G[Validation & Backtesting]
+    G --> H[Reviewable Compliance Insights]
+```
+Core engineering concepts: document parsing, semantic retrieval,
+embeddings, vector databases, multi-agent orchestration, source-grounded
+outputs, and API-based application delivery.
+📜 Certifications
+- Blockchain & Hyperledger Fabric --- Infosys Springboard
+- Deep Learning for NLP --- Infosys Springboard
+- Cloud for Engineering Leaders --- Infosys Springboard
+- Security for Engineering Leaders --- Infosys Springboard
+- Building an Agile Mindset --- Infosys Springboard
+🎯 Current Focus
+- 🚀 Building impactful AI and full-stack applications.
+- 🧠 Exploring AI agents, MCP, and RAG architectures.
+- 📈 Strengthening Data Structures & Algorithms.
+- ☁️ Learning scalable backend and system design.
+- 🔧 Improving software quality, testing, and deployment practices.
+📊 GitHub Statistics
+::: {align="center"}
+`<img height="165" src="https://github-readme-stats.vercel.app/api?username=GANESH607&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Ganesh's GitHub statistics" />`{=html}
+`<img height="165" src="https://streak-stats.demolab.com?user=GANESH607&theme=tokyonight&hide_border=true" alt="GitHub streak" />`{=html}
+:::::: {align="center"}
+`<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GANESH607&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />`{=html}
+:::🤝 Connect With Me
+::: {align="center"}
+`<a href="mailto:iganeshilango@gmail.com">`{=html}
+`<img src="https://img.shields.io/badge/Email-iganeshilango%40gmail.com-0A66C2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />`{=html}
+`</a>`{=html} `<a href="https://linkedin.com/in/ganesh-ilango">`{=html}
+`<img src="https://img.shields.io/badge/LinkedIn-Ganesh%20Ilango-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />`{=html}
+`</a>`{=html} `<a href="https://github.com/GANESH607">`{=html}
+`<img src="https://img.shields.io/badge/GitHub-GANESH607-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />`{=html}
+`</a>`{=html}
+:::::: {align="center"}
+### 💙 "Striving to build intelligent systems that create real-world impact."
 
-Currently, I am exploring Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), AI Agents, Model Context Protocol (MCP), and enterprise-level backend architectures.
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Programming Languages
-
-* Python
-* Java
-
-
-### 🌐 Web Development
-
-* React.js
-* Node.js
-* Express.js
-* Spring Boot
-* REST APIs
-
-### 🗄️ Databases
-
-* MongoDB
-* MySQL
-* SQL
-
-### 🤖 Artificial Intelligence & Machine Learning
-
-* NumPy
-* Pandas
-* Scikit-learn
-* Deep Learning
-* Time-Series Analysis
-* Feature Engineering
-* YOLO Object Detection
-* Retrieval-Augmented Generation (RAG)
-* Large Language Models (LLMs)
-
-### ⚙️ Tools & Platforms
-
-* Git
-* GitHub
-* VS Code
-* Postman
-* MongoDB Compass
-
----
-
-# 🚀 Top Projects
-
-## 🤖 MEMOFLUX – AI-Powered Developer Automation Platform
-
-**Tech Stack:** LLMs, RAG, MCP, MongoDB, Node.js
-
-* Developed an AI-powered multi-agent system that automates software development workflows.
-* Generated technical documentation, test cases, bug reports, and code insights from repositories.
-* Implemented embedding-based retrieval for contextual understanding of large codebases.
-* Stored task history in MongoDB and automated report delivery through email integration.
-* Designed to improve developer productivity by reducing repetitive engineering tasks.
-
----
-
-## 🚆 Train Reservation Management System
-
-**Tech Stack:** Java, Spring Boot, MySQL, REST APIs
-
-* Built a complete train reservation platform inspired by real-world railway booking systems.
-* Implemented train search, seat booking, ticket cancellation, and booking history management.
-* Developed secure REST APIs using Spring Boot.
-* Designed database schemas for trains, passengers, bookings, and seat allocation.
-* Handled booking workflows and reservation logic for efficient seat management.
-* Focused on scalability and real-world edge cases such as concurrent booking requests.
-
----
-
-## 🧠 WakeWise – Sleep Alertness Prediction System
-
-**Tech Stack:** Python, LSTM, Deep Learning, Time-Series Analysis
-
-* Developed an AI-based system to predict human alertness levels using sleep history and circadian rhythm patterns.
-* Implemented LSTM models to analyze temporal sleep behavior.
-* Simulated biological alertness cycles using time-series forecasting techniques.
-* Generated real-time alertness scores to assist in productivity and fatigue management.
-* Explored decision-making behavior through alertness-based prediction models.
-
----
-
-## 🔬 Additional Projects
-
-### 🎯 YOLO-Based Object Detection System
-
-**Tech Stack:** Python, YOLO, OpenCV, Deep Learning
-
-* Built a real-time object detection system using the YOLO architecture.
-* Detected and classified multiple objects simultaneously from images and video streams.
-* Integrated OpenCV for image processing and visualization.
-* Optimized inference performance for real-time applications.
-* Explored practical applications in surveillance, automation, and smart monitoring systems.
-
----
-
-### 📚 Library Management System
-
-**Tech Stack:** MongoDB, Express.js, React.js, Node.js
-
-* Developed a full-stack library management platform.
-* Built REST APIs for book management and issuing workflows.
-* Implemented:
-
-  * Book availability tracking
-  * User management
-  * Invoice generation
-  * Genre-based filtering
-  * Dynamic database-driven content rendering
-
----
-
-## 📜 Certifications
-
-* Blockchain & Hyperledger Fabric – Infosys Springboard
-* Deep Learning for NLP – Infosys Springboard
-* Cloud for Engineering Leaders – Infosys Springboard
-* Security for Engineering Leaders – Infosys Springboard
-* Building an Agile Mindset – Infosys Springboard
-
----
-
-## 🎯 Current Focus
-
-* 🚀 Building impactful AI and Full-Stack projects
-* 🧠 Exploring AI Agents, MCP, and RAG Architectures
-* 📈 Strengthening Data Structures & Algorithms
-* ☁️ Learning Scalable Backend System Design
-* 🤖 Developing Production-Ready AI Applications
-
----
-
-## 📊 GitHub Stats
-
-![Ganesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=GANESH607\&show_icons=true\&theme=tokyonight\&hide_border=true\&cache_seconds=86400)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=GANESH607\&theme=tokyonight\&hide_border=true)
-
----
-
-## 📫 Connect With Me
-
-📧 Email: [iganeshilango@gmail.com](mailto:iganeshilango@gmail.com)
-
-💼 LinkedIn: https://linkedin.com/in/ganesh-ilango
-
-💻 GitHub: https://github.com/GANESH607
-
----
-
-⭐ **"Striving to build intelligent systems that create real-world impact."**
+`<sub>`{=html}Thanks for visiting my profile. Feel free to explore my
+repositories and connect!`</sub>`{=html}
+:::
