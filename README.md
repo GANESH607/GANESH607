@@ -33,11 +33,15 @@ Currently exploring Large Language Models (LLMs), Retrieval-Augmented Generation
 
 ---
 
+
+
 ## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,react,nodejs,express,spring,mongodb,mysql,tensorflow,git,github,docker,postman,vscode&theme=dark&perline=8" />
-</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,react,nodejs,express,spring,fastapi,flask,mongodb,mysql,tensorflow,git,github,vscode,docker,postman&theme=dark&perline=8" />
+</div>
+
+
 
 ### Programming Languages
 - Python
