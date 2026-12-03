@@ -35,8 +35,8 @@ Currently exploring Large Language Models (LLMs), Retrieval-Augmented Generation
 
 
 
-<details>
-<summary><b>🛠️ Tech Stack</b></summary>
+## 🛠️ Tech Stack
+
 <div>
 
 ### 💻 Programming Languages
@@ -88,7 +88,7 @@ Currently exploring Large Language Models (LLMs), Retrieval-Augmented Generation
 </div>
 
 </div>
-</details>
+
 ## 🚀 Featured Projects
 
 ### 🤖 CIDAN – Multi-Agent Regulatory Compliance System
