@@ -1,18 +1,14 @@
-# 👋 Hi, I'm Ganesh I
 
-🎓 Final Year B.Tech Student in Artificial Intelligence & Data Science
-📍 India
-💡 Passionate about Artificial Intelligence, Machine Learning, Backend Development, and Scalable Software Systems
 
----
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,50:8A2BE2,100:4169E1&height=200&section=header&text=Ganesh%20I&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38](https://capsule-render.vercel.app/api?type=waving\&color=0:6A5ACD,50:8A2BE2,100:4169E1\&height=200\&section=header\&text=Ganesh%20I\&fontSize=50\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38)" width="100%" /> \</p>
 
-## 🚀 About Me
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2500&pause=800&color=9370DB&center=true&vCenter=true&width=750&lines=AI+%26+Data+Science+Student;Backend+%26+Full-Stack+Developer;Building+AI+Agents+%7C+RAG+%7C+MCP;Turning+Ideas+Into+Intelligent+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=2500\&pause=800\&color=9370DB\&center=true\&vCenter=true\&width=750\&lines=AI+%26+Data+Science+Student;Backend+%26+Full-Stack+Developer;Building+AI+Agents+%7C+RAG+%7C+MCP;Turning+Ideas+Into+Intelligent+Solutions)" /> \</p>
 
-I am a Final Year AI & Data Science student with a strong interest in building intelligent systems and scalable backend applications. I enjoy working at the intersection of Artificial Intelligence, Machine Learning, and Software Engineering to create solutions that solve real-world problems.
+\<h3 align="center">🎓 Final Year B.Tech | Artificial Intelligence & Data Science\</h3> \<p align="center">📍 India | 🤖 AI & Machine Learning | ⚙️ Backend Development\</p>
 
-Currently, I am exploring Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), AI Agents, Model Context Protocol (MCP), and enterprise-level backend architectures.
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=GANESH607&label=Profile%20Views&color=8A2BE2&style=flat](https://komarev.com/ghpvc/?username=GANESH607\&label=Profile%20Views\&color=8A2BE2\&style=flat)" /> \</p>
 
----
+
 
 ## 🛠️ Tech Stack
 
