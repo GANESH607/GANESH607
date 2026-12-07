@@ -180,6 +180,12 @@ An AI-powered developer productivity platform that uses repository context to au
 
 ### 📚 MERN Library Management System
 
+<p align="center">
+  <img src="./assets/projects/mern-library-circulation-flow.gif"
+       width="100%"
+       alt="MERN Library Management circulation workflow animation" />
+</p>
+
 **Tech Stack:** MongoDB, Express.js, React.js, Node.js
 
 - Developed a full-stack library management platform.
