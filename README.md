@@ -91,40 +91,25 @@ Currently exploring Large Language Models (LLMs), Retrieval-Augmented Generation
 
 ## 🚀 Featured Projects
 
+
+
 ### 🤖 CIDAN – Multi-Agent Regulatory Compliance System
 
-**Tech Stack:** Python, LangChain, LangGraph, ChromaDB, NVIDIA NIM, RAG
-
-- Developed a multi-agent system to analyze regulatory circulars and identify compliance obligations.
-- Implemented four specialized agents for obligation extraction, policy mapping, rule proposal, and test-case generation.
-- Used LangGraph to orchestrate agent workflows and coordinate processing.
-- Integrated vector-based document retrieval using ChromaDB and embeddings.
-- Generated structured impact reports and proposed rule changes for review.
-
-🔗 [View Repository](https://github.com/Dakshnamorthy/virtusa-agent)
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=1000&color=9370DB&center=true&vCenter=true&width=750&lines=Multi-Agent+Regulatory+Compliance;Obligation+Extraction+%7C+Policy+Mapping;AI-Powered+Rule+Proposals+%26+Testing](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=2500\&pause=1000\&color=9370DB\&center=true\&vCenter=true\&width=750\&lines=Multi-Agent+Regulatory+Compliance;Obligation+Extraction+%7C+Policy+Mapping;AI-Powered+Rule+Proposals+%26+Testing)" /> \</p>
 
 ### 🚆 Smart Train Reservation Management System
 
-**Tech Stack:** Java, Spring Boot, Java Swing, MySQL, Spring Security, JWT, Redis, Razorpay
-
-- Built a train reservation platform inspired by real-world railway booking systems.
-- Implemented train search, seat booking, ticket cancellation, and booking history.
-- Developed secure REST APIs using Spring Boot and Spring Security.
-- Integrated JWT-based authentication and authorization.
-- Used Redis caching to improve application performance.
-- Designed booking workflows with consideration for concurrent seat reservations.
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=1000&color=4169E1&center=true&vCenter=true&width=750&lines=Smart+Train+Reservation+System;Secure+Booking+%7C+Real-Time+Seat+Management;Spring+Boot+%7C+Redis+%7C+MySQL](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=2500\&pause=1000\&color=4169E1\&center=true\&vCenter=true\&width=750\&lines=Smart+Train+Reservation+System;Secure+Booking+%7C+Real-Time+Seat+Management;Spring+Boot+%7C+Redis+%7C+MySQL)" />
+\</p>
 
 ### 🧠 MEMOFLUX – AI-Powered Developer Automation Platform
 
-**Tech Stack:** LLMs, RAG, MCP, MongoDB, Node.js
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=1000&color=8A2BE2&center=true&vCenter=true&width=750&lines=AI-Powered+Developer+Automation;RAG+%7C+MCP+%7C+LLM+Integration;Automating+Developer+Workflows](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=2500\&pause=1000\&color=8A2BE2\&center=true\&vCenter=true\&width=750\&lines=AI-Powered+Developer+Automation;RAG+%7C+MCP+%7C+LLM+Integration;Automating+Developer+Workflows)" />
+\</p>
 
-- Developed an AI-powered developer automation platform to simplify software engineering workflows.
-- Generated technical documentation, test cases, bug reports, and code insights from repositories.
-- Implemented embedding-based retrieval for contextual understanding of codebases.
-- Stored task history in MongoDB and automated report delivery through email integration.
-- Designed to improve developer productivity by reducing repetitive engineering tasks.
 
----
 
 ## 🔬 Other Projects
 
