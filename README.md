@@ -89,27 +89,63 @@ Currently exploring Large Language Models (LLMs), Retrieval-Augmented Generation
 
 </div>
 
+
+
+
 ## 🚀 Featured Projects
 
+### 🤖 CIDAN — Multi-Agent Regulatory Compliance System
 
+\<p align="center">   \<img src="./assets/projects/cidan-terminal.svg" width="100%" alt="CIDAN terminal animation" /> \</p>
 
-### 🤖 CIDAN – Multi-Agent Regulatory Compliance System
+An AI-powered regulatory compliance system that transforms regulatory circulars into structured obligations and proposed rule changes.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=1000&color=9370DB&center=true&vCenter=true&width=750&lines=Multi-Agent+Regulatory+Compliance;Obligation+Extraction+%7C+Policy+Mapping;AI-Powered+Rule+Proposals+%26+Testing" alt="CIDAN Animation" />
-</p>
+- Developed four specialized agents for obligation extraction, policy mapping, rule proposals, and test-case generation.
+- Orchestrated agent workflows using LangGraph and LangChain.
+- Integrated ChromaDB for document retrieval and NVIDIA NIM for LLM processing.
+- Generates structured compliance impact reports for human review.
+
+**Tech Stack:** Python · LangChain · LangGraph · ChromaDB · NVIDIA NIM · RAG
+
+🔗 [**GitHub Repository**](https://github.com/Dakshnamorthy/virtusa-agent)
+
+---
 
 ### 🚆 Smart Train Reservation Management System
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=1000&color=4169E1&center=true&vCenter=true&width=750&lines=Smart+Train+Reservation+System;Secure+Booking+%7C+Real-Time+Seat+Management;Spring+Boot+%7C+Redis+%7C+MySQL" alt="Train Reservation Animation" />
-</p>
+\<p align="center">   \<img src="./assets/projects/train-reservation.svg" width="100%" alt="Train reservation animation" /> \</p>
 
-### 🧠 MEMOFLUX – AI-Powered Developer Automation Platform
+A railway reservation application designed to manage train searches, secure bookings, seat availability, cancellations, and payments.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=1000&color=8A2BE2&center=true&vCenter=true&width=750&lines=AI-Powered+Developer+Automation;RAG+%7C+MCP+%7C+LLM+Integration;Automating+Developer+Workflows" alt="MEMOFLUX Animation" />
-</p>
+- Implemented train search, seat reservations, cancellations, and booking history.
+- Developed REST APIs using Spring Boot with Spring Security and JWT authentication.
+- Integrated Redis caching for seat availability.
+- Implemented transactional booking workflows to prevent duplicate seat allocation during concurrent reservations.
+- Integrated Razorpay for payment processing.
+
+**Tech Stack:** Java · Spring Boot · Java Swing · MySQL · Spring Security · JWT · Redis · Razorpay
+
+🔗 [**GitHub Repository**](https://github.com/GANESH607/train_reservation)
+
+---
+
+### 🧠 MEMOFLUX — AI-Powered Developer Automation Platform
+
+\<p align="center">
+&#x20; \<img src="./assets/projects/memoflux-workflow\.svg" width="100%" alt="MEMOFLUX workflow animation" />
+\</p>
+
+An AI-powered developer productivity platform that uses repository context to automate repetitive software engineering tasks.
+
+- Generates technical documentation, test cases, bug reports, and code insights.
+- Uses Retrieval-Augmented Generation (RAG) and embedding-based retrieval to understand repository context.
+- Explores Model Context Protocol (MCP) for developer workflow automation.
+- Stores task history in MongoDB and supports automated email reports.
+
+**Tech Stack:** LLMs · RAG · MCP · MongoDB · Node.js
+
+🔗 [**GitHub Repository**](https://github.com/GANESH607/memoflux)
+
 
 
 
