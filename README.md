@@ -95,19 +95,21 @@ Currently exploring Large Language Models (LLMs), Retrieval-Augmented Generation
 
 ### 🤖 CIDAN – Multi-Agent Regulatory Compliance System
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=1000&color=9370DB&center=true&vCenter=true&width=750&lines=Multi-Agent+Regulatory+Compliance;Obligation+Extraction+%7C+Policy+Mapping;AI-Powered+Rule+Proposals+%26+Testing](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=2500\&pause=1000\&color=9370DB\&center=true\&vCenter=true\&width=750\&lines=Multi-Agent+Regulatory+Compliance;Obligation+Extraction+%7C+Policy+Mapping;AI-Powered+Rule+Proposals+%26+Testing)" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=1000&color=9370DB&center=true&vCenter=true&width=750&lines=Multi-Agent+Regulatory+Compliance;Obligation+Extraction+%7C+Policy+Mapping;AI-Powered+Rule+Proposals+%26+Testing" alt="CIDAN Animation" />
+</p>
 
 ### 🚆 Smart Train Reservation Management System
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=1000&color=4169E1&center=true&vCenter=true&width=750&lines=Smart+Train+Reservation+System;Secure+Booking+%7C+Real-Time+Seat+Management;Spring+Boot+%7C+Redis+%7C+MySQL](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=2500\&pause=1000\&color=4169E1\&center=true\&vCenter=true\&width=750\&lines=Smart+Train+Reservation+System;Secure+Booking+%7C+Real-Time+Seat+Management;Spring+Boot+%7C+Redis+%7C+MySQL)" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=1000&color=4169E1&center=true&vCenter=true&width=750&lines=Smart+Train+Reservation+System;Secure+Booking+%7C+Real-Time+Seat+Management;Spring+Boot+%7C+Redis+%7C+MySQL" alt="Train Reservation Animation" />
+</p>
 
 ### 🧠 MEMOFLUX – AI-Powered Developer Automation Platform
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=1000&color=8A2BE2&center=true&vCenter=true&width=750&lines=AI-Powered+Developer+Automation;RAG+%7C+MCP+%7C+LLM+Integration;Automating+Developer+Workflows](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=2500\&pause=1000\&color=8A2BE2\&center=true\&vCenter=true\&width=750\&lines=AI-Powered+Developer+Automation;RAG+%7C+MCP+%7C+LLM+Integration;Automating+Developer+Workflows)" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=1000&color=8A2BE2&center=true&vCenter=true&width=750&lines=AI-Powered+Developer+Automation;RAG+%7C+MCP+%7C+LLM+Integration;Automating+Developer+Workflows" alt="MEMOFLUX Animation" />
+</p>
 
 
 
