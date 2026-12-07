@@ -96,8 +96,9 @@ Currently exploring Large Language Models (LLMs), Retrieval-Augmented Generation
 
 ### 🤖 CIDAN — Multi-Agent Regulatory Compliance System
 
-\<p align="center">   \<img src="./assets/projects/cidan-terminal.svg" width="100%" alt="CIDAN terminal animation" /> \</p>
-
+<p align="center">
+  <img src="./assets/projects/cidan-terminal.svg" width="100%" alt="CIDAN terminal animation" />
+</p>
 An AI-powered regulatory compliance system that transforms regulatory circulars into structured obligations and proposed rule changes.
 
 - Developed four specialized agents for obligation extraction, policy mapping, rule proposals, and test-case generation.
@@ -113,8 +114,9 @@ An AI-powered regulatory compliance system that transforms regulatory circulars 
 
 ### 🚆 Smart Train Reservation Management System
 
-\<p align="center">   \<img src="./assets/projects/train-reservation.svg" width="100%" alt="Train reservation animation" /> \</p>
-
+<p align="center">
+  <img src="./assets/projects/train-reservation.svg" width="100%" alt="Train reservation animation" />
+</p>
 A railway reservation application designed to manage train searches, secure bookings, seat availability, cancellations, and payments.
 
 - Implemented train search, seat reservations, cancellations, and booking history.
@@ -131,9 +133,9 @@ A railway reservation application designed to manage train searches, secure book
 
 ### 🧠 MEMOFLUX — AI-Powered Developer Automation Platform
 
-\<p align="center">
-&#x20; \<img src="./assets/projects/memoflux-workflow\.svg" width="100%" alt="MEMOFLUX workflow animation" />
-\</p>
+<p align="center">
+  <img src="./assets/projects/memoflux-workflow.svg" width="100%" alt="MEMOFLUX workflow animation" />
+</p>
 
 An AI-powered developer productivity platform that uses repository context to automate repetitive software engineering tasks.
 
