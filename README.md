@@ -181,7 +181,7 @@ An AI-powered developer productivity platform that uses repository context to au
 ### 📚 MERN Library Management System
 
 <p align="center">
-  <img src="./assets/projects/mern-library-circulation-flow.gif"
+  <img src="./assets/projects/mern-library-circulation-flow-clean.gif"
        width="100%"
        alt="MERN Library Management circulation workflow animation" />
 </p>
