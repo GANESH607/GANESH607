@@ -172,11 +172,21 @@ An AI-powered developer productivity platform that uses repository context to au
 
 ### 🎯 YOLO-Based Real-Time Object Detection
 
-**Tech Stack:** Python, YOLO, OpenCV, Deep Learning
+A computer vision demonstration showcasing a YOLO-based object detection workflow through a simulated real-time camera feed.
 
-- Built a real-time object detection system using the YOLO architecture.
-- Detected and classified multiple objects from images and video streams.
-- Integrated OpenCV for image processing and visualization.
+- Demonstrates detection of pedestrians, cars, buses and bicycles.
+- Visualizes objects using bounding boxes, class labels and confidence scores.
+- Showcases frame capture, YOLO inference and object localization.
+- Uses OpenCV for computer vision and image-processing workflows.
+
+**Tech Stack:** Python · YOLO · OpenCV · Deep Learning
+
+**Project Demonstration:**
+
+https://github.com/user-attachments/assets/5e1574b8-c625-4f8c-95a1-8c1b8e709d50
+
+
+
 
 ### 📚 MERN Library Management System
 
