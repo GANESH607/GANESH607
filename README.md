@@ -164,7 +164,13 @@ An AI-powered developer productivity platform that uses repository context to au
 
 ### 🧠 WakeWise – Sleep Alertness Prediction System
 
-<p align="center">   <img     src="./assets/projects/wakewise-alertness-demo.gif"     width="100%"     alt="WakeWise sleep alertness prediction workflow demonstration"   /> </p>
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/GANESH607/GANESH607/main/assets/projects/wakewise-alertness-demo.gif"
+    width="100%"
+    alt="WakeWise sleep alertness prediction demo"
+  />
+</p>
 
 **Tech Stack:** Python, LSTM, NumPy, Pandas, Streamlit
 
