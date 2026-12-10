@@ -172,6 +172,12 @@ An AI-powered developer productivity platform that uses repository context to au
 
 ### 🎯 YOLO-Based Real-Time Object Detection
 
+<p align="center">
+  <img src="./assets/projects/yolo-object-detection-demo.gif"
+       width="100%"
+       alt="YOLO real-time object detection demo" />
+</p>
+
 A computer vision demonstration showcasing a YOLO-based object detection workflow through a simulated real-time camera feed.
 
 - Demonstrates detection of pedestrians, cars, buses and bicycles.
@@ -181,11 +187,7 @@ A computer vision demonstration showcasing a YOLO-based object detection workflo
 
 **Tech Stack:** Python · YOLO · OpenCV · Deep Learning
 
-<p align="center">
-  <img src="./assets/projects/yolo-object-detection-demo.gif"
-       width="100%"
-       alt="YOLO real-time object detection demo" />
-</p>
+
 
 
 
