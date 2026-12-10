@@ -181,9 +181,11 @@ A computer vision demonstration showcasing a YOLO-based object detection workflo
 
 **Tech Stack:** Python · YOLO · OpenCV · Deep Learning
 
-**Project Demonstration:**
-
-https://github.com/user-attachments/assets/5e1574b8-c625-4f8c-95a1-8c1b8e709d50
+<p align="center">
+  <img src="./assets/projects/yolo-object-detection-demo.gif"
+       width="100%"
+       alt="YOLO real-time object detection demo" />
+</p>
 
 
 
